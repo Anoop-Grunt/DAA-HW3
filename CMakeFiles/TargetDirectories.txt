@@ -1,0 +1,3 @@
+/home/feldspar/college/DAA/HW3/CMakeFiles/1.dir
+/home/feldspar/college/DAA/HW3/CMakeFiles/edit_cache.dir
+/home/feldspar/college/DAA/HW3/CMakeFiles/rebuild_cache.dir
